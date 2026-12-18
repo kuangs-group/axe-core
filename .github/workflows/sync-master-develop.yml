@@ -11,4 +11,4 @@ jobs:
         with:
           github-token: ${{ secrets.GITHUB_TOKEN }}
           pr-title: 'chore: merge master into develop'
-          pr-reviewers: straker,WilcoFiers,stephenmathieson
+          pr-reviewers: YunZhaoAI
